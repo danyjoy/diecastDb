@@ -2,8 +2,8 @@
   "source": "findmyhw.com",
   "collection": "mainline",
   "release_year": 2026,
-  "scraped_at": "2026-11-09T15:46:17.440Z",
-  "count": 441,
+  "scraped_at": "2026-11-16T15:21:28.119Z",
+  "count": 443,
   "cars": [
     {
       "id": "JJJ02_1",
@@ -14918,6 +14918,40 @@
       ]
     },
     {
+      "id": "JPD55_1",
+      "title": "Custom '66 Toronado",
+      "sku": "JPD55",
+      "sku_variation": "1",
+      "release_year": 2026,
+      "series_name": "Factory Fresh",
+      "assortment": "Mainline",
+      "segment": "Mainline",
+      "rarity": null,
+      "mainline_index": null,
+      "series_index": "4/5",
+      "scale": "1/64",
+      "casting_designer": "Rob Matthes",
+      "art_director": "Mike McClone",
+      "country_of_origin": "Malaysia",
+      "body_color": "Tropic Turquoise",
+      "base_material": "Plastic",
+      "base_color": "Chrome",
+      "wheel_types": "LW-Wire Spoke",
+      "oem": "",
+      "interior_colors": "Black",
+      "window_colors": null,
+      "casting_number": "JJH45",
+      "created_at": "2026-11-10 03:02:17",
+      "updated_at": null,
+      "images": [
+        "https://findmyhw.com/media/images/JPD55_1/JPD55_1_1.webp",
+        "https://findmyhw.com/media/images/JPD55_1/JPD55_1_2.webp",
+        "https://findmyhw.com/media/images/JPD55_1/JPD55_1_3.webp",
+        "https://findmyhw.com/media/images/JPD55_1/JPD55_1_4.webp",
+        "https://findmyhw.com/media/images/JPD55_1/JPD55_1_5.webp"
+      ]
+    },
+    {
       "id": "JPD54_1",
       "title": "'94 Audi Avant RS2",
       "sku": "JPD54",
@@ -14983,6 +15017,40 @@
         "https://findmyhw.com/media/images/JPD53_1/JPD53_1_3.webp",
         "https://findmyhw.com/media/images/JPD53_1/JPD53_1_4.webp",
         "https://findmyhw.com/media/images/JPD53_1/JPD53_1_5.webp"
+      ]
+    },
+    {
+      "id": "JPD52_1",
+      "title": "Nissan Skyline GT-R (BNR34)",
+      "sku": "JPD52",
+      "sku_variation": "1",
+      "release_year": 2026,
+      "series_name": null,
+      "assortment": "Mainline",
+      "segment": "Mainline",
+      "rarity": null,
+      "mainline_index": null,
+      "series_index": "10/10",
+      "scale": "1/64",
+      "casting_designer": "Phil Riehlman",
+      "art_director": null,
+      "country_of_origin": "Malaysia",
+      "body_color": "Yellow",
+      "base_material": "Plastic",
+      "base_color": "Black",
+      "wheel_types": "6SP 6-Spoke",
+      "oem": "Nissan",
+      "interior_colors": "Black",
+      "window_colors": null,
+      "casting_number": "R0922",
+      "created_at": "2026-11-10 03:02:16",
+      "updated_at": null,
+      "images": [
+        "https://findmyhw.com/media/images/JPD52_1/JPD52_1_1.webp",
+        "https://findmyhw.com/media/images/JPD52_1/JPD52_1_2.webp",
+        "https://findmyhw.com/media/images/JPD52_1/JPD52_1_3.webp",
+        "https://findmyhw.com/media/images/JPD52_1/JPD52_1_4.webp",
+        "https://findmyhw.com/media/images/JPD52_1/JPD52_1_5.webp"
       ]
     }
   ]

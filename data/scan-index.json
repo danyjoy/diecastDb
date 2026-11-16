@@ -1,4 +1,4 @@
-{"built_at":"2026-11-09","fields":["id","title","year","assortment","sku","number","series","rarity","img","color"],"cars":[
+{"built_at":"2026-11-16","fields":["id","title","year","assortment","sku","number","series","rarity","img","color"],"cars":[
 ["JNX81_1","Batmobile","2027","mainline","JNX81","1","Batman","",1,"Pearl Purple"],
 ["JNY02_1","'84 Audi Sport quattro","2027","mainline","JNY02","2","HW Dirt","",1,"British Racing Green"],
 ["JNX82_1","McLaren F1","2027","mainline","JNX82","3","HW Fan Driven","",1,"Electric Blue"],
@@ -491,8 +491,10 @@
 ["JJK64_1","'67 Pontiac Firebird 400","2026","mainline","JJK64","249","Cool Classics","",1,"Metalflake Blue"],
 ["JJM29_1","'67 Pontiac Firebird 400","2026","mainline","JJM29","249","Cool Classics","sth",1,"Spectraflame Sky Blue"],
 ["JJH78_1","Porsche 908-3","2026","mainline","JJH78","250","Cool Classics","",1,"Gulf Racing Blue"],
+["JPD55_1","Custom '66 Toronado","2026","mainline","JPD55","4/5","Factory Fresh","",1,"Tropic Turquoise"],
 ["JPD54_1","'94 Audi Avant RS2","2026","mainline","JPD54","8/10","Wagons","",1,"Metalflake Green"],
 ["JPD53_1","Corvette C7 Z06","2026","mainline","JPD53","9/10","Nightspeed","",1,"Metallic Green"],
+["JPD52_1","Nissan Skyline GT-R (BNR34)","2026","mainline","JPD52","10/10","","",1,"Yellow"],
 ["JBB06_1","'15 LAND ROVER DEFENDER DOUBLE CAB","2025","mainline","JBB06","179","HW Dirt","",1,"Dark Red"],
 ["HYY35_1","'15 LAND ROVER DEFENDER DOUBLE CAB","2025","mainline","HYY35","179","HW Dirt","",1,"Dark Green"],
 ["JBC00_1","'15 LAND ROVER DEFENDER DOUBLE CAB","2025","mainline","JBC00","179","HW Dirt","",1,"Gloss yellow"],
@@ -16566,6 +16568,7 @@
 ["JKY60_1","Custom '69 Volkswagen Squareback","2026","silver-series","JKY60","2/6","Off-Road Rally","",1,"Earthy Meadow"],
 ["JKY49_1","Kool Kombi","2026","silver-series","JKY49","4/6","Sunset Race","",1,"Gloss Dark Orange"],
 ["JKY62_1","Land Rover Defender '90","2026","silver-series","JKY62","5/6","Off-Road Rally","",1,"Smoked Chestnut"],
+["JKY63_1","Mazda RX-8","2026","silver-series","JKY63","4/6","Pantone","",1,"Brilliant Blue"],
 ["JKY52_1","NISSAN FAIRLADY Z","2026","silver-series","JKY52","1/6","Sunset Race","",1,"Metalflake Vibrant Blue"],
 ["JKY56_1","PORSCHE 911 TURBO 3.6 (964)","2026","silver-series","JKY56","5/6","Pantone","",1,"Bright Maritime"],
 ["JKY53_1","Porsche 934.5","2026","silver-series","JKY53","6/6","Sunset Race","",1,"Bumblebee"],
